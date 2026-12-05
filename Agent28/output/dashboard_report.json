@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "rows": 12,
+    "columns": [
+      "month",
+      "product",
+      "revenue",
+      "units"
+    ],
+    "numeric_columns": [
+      "revenue",
+      "units"
+    ],
+    "categorical_columns": [
+      "month",
+      "product"
+    ],
+    "missing_values": {
+      "month": 0,
+      "product": 0,
+      "revenue": 0,
+      "units": 0
+    }
+  },
+  "suggested_charts": [
+    {
+      "chart": "bar",
+      "reason": "Compare a numeric measure across categories (month vs revenue).",
+      "x": "month",
+      "y": "revenue"
+    },
+    {
+      "chart": "histogram",
+      "reason": "Inspect the distribution of a numeric column.",
+      "column": "revenue"
+    },
+    {
+      "chart": "line",
+      "reason": "Show how a numeric measure changes across time-like categories.",
+      "x": "month",
+      "y": "revenue"
+    },
+    {
+      "chart": "scatter",
+      "reason": "Explore the relationship between two numeric columns.",
+      "x": "revenue",
+      "y": "units"
+    }
+  ],
+  "charts_created": [
+    "C:\\Users\\anujr\\downloads\\ai_agents_vol1_partB\\Python_AI_Build_100_Agents_Vol1_PartB_Agents26-50_LIVE_TESTED_RELEASE_CANDIDATE\\PartB_Agents_26_50\\Agent28\\output\\charts\\category_comparison.png",
+    "C:\\Users\\anujr\\downloads\\ai_agents_vol1_partB\\Python_AI_Build_100_Agents_Vol1_PartB_Agents26-50_LIVE_TESTED_RELEASE_CANDIDATE\\PartB_Agents_26_50\\Agent28\\output\\charts\\revenue_histogram.png",
+    "C:\\Users\\anujr\\downloads\\ai_agents_vol1_partB\\Python_AI_Build_100_Agents_Vol1_PartB_Agents26-50_LIVE_TESTED_RELEASE_CANDIDATE\\PartB_Agents_26_50\\Agent28\\output\\charts\\numeric_relationship.png",
+    "C:\\Users\\anujr\\downloads\\ai_agents_vol1_partB\\Python_AI_Build_100_Agents_Vol1_PartB_Agents26-50_LIVE_TESTED_RELEASE_CANDIDATE\\PartB_Agents_26_50\\Agent28\\output\\charts\\monthly_trend.png"
+  ]
+}

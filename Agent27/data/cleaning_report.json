@@ -1,0 +1,36 @@
+{
+  "before": {
+    "row_count": 10,
+    "duplicate_rows": 1,
+    "missing_values_by_column": {
+      "student_id": 0,
+      "name": 1,
+      "age": 1,
+      "class": 0,
+      "city": 1
+    },
+    "blank_name_rows": 1,
+    "invalid_age_values": 2
+  },
+  "after": {
+    "row_count": 9,
+    "duplicate_rows": 0,
+    "missing_values_by_column": {
+      "student_id": 0,
+      "name": 1,
+      "age": 2,
+      "class": 0,
+      "city": 1
+    },
+    "blank_name_rows": 1,
+    "invalid_age_values": 2
+  },
+  "rules_applied": [
+    "Trim text fields",
+    "Normalize repeated whitespace",
+    "Title-case names and cities",
+    "Convert age to numeric; invalid ages become missing",
+    "Remove exact duplicate rows",
+    "Do not infer missing names or ages"
+  ]
+}

@@ -1,0 +1,10 @@
+Title: Sample Source — Official Documentation
+URL: https://example.com/docs
+Notes: This example source describes the feature's intended behavior.
+It also lists known constraints and configuration requirements.
+
+---
+
+Title: Sample Source — Independent Review
+URL: https://example.org/review
+Notes: This example source discusses practical testing and potential limitations.
