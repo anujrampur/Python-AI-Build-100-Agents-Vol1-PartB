@@ -1,4 +1,4 @@
-﻿import argparse
+import argparse
 from guardrails import SafeAgent
 
 def main():

@@ -1,4 +1,4 @@
-﻿import argparse
+import argparse
 from agents import SupportManager
 
 def main():
